@@ -1,3 +1,5 @@
+# ResNeXt 图像分类实验
+
 ## 项目简介
 本项目手动实现了一个轻量化 ResNeXt 网络，在给定的 101 类图像数据集上完成图像分类全流程。  
 通过本项目，深入理解了 ResNeXt 的核心设计思想、分组卷积与基数的概念，并与 ResNet 进行了结构对比分析。
@@ -919,3 +921,8 @@ ResNeXt 项目环境验证工具
 - ResNeXt 论文作者何恺明的相关资料：[何恺明个人主页](https://kaiminghe.github.io/)
 
 ---
+
+
+## 项目维护
+
+[开发与自动化约定](docs/DEVELOPMENT.md) · [项目导航](https://github.com/lizhengyi3003)
